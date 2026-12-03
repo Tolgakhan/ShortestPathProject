@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="480" style="background:#fff;font-family:Segoe UI,Arial,sans-serif">
+<text x="410.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Seyrek Çizgelerde (E ≈ 4V) Çalışma Süresi Karşılaştırması</text>
+<line x1="80" y1="415.0" x2="790" y2="415.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="419.0" text-anchor="end" font-size="11" fill="#444">0.0</text>
+<line x1="80" y1="343.0" x2="790" y2="343.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="347.0" text-anchor="end" font-size="11" fill="#444">63.0</text>
+<line x1="80" y1="271.0" x2="790" y2="271.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="275.0" text-anchor="end" font-size="11" fill="#444">126.0</text>
+<line x1="80" y1="199.0" x2="790" y2="199.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="203.0" text-anchor="end" font-size="11" fill="#444">189.0</text>
+<line x1="80" y1="127.0" x2="790" y2="127.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="131.0" text-anchor="end" font-size="11" fill="#444">252.0</text>
+<line x1="80" y1="55.0" x2="790" y2="55.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="70" y="59.0" text-anchor="end" font-size="11" fill="#444">315.0</text>
+<line x1="80.0" y1="55" x2="80.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="80.0" y="435" text-anchor="middle" font-size="11" fill="#444">0</text>
+<line x1="222.0" y1="55" x2="222.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="222.0" y="435" text-anchor="middle" font-size="11" fill="#444">2000</text>
+<line x1="364.0" y1="55" x2="364.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="364.0" y="435" text-anchor="middle" font-size="11" fill="#444">4000</text>
+<line x1="506.0" y1="55" x2="506.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="506.0" y="435" text-anchor="middle" font-size="11" fill="#444">6000</text>
+<line x1="648.0" y1="55" x2="648.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="648.0" y="435" text-anchor="middle" font-size="11" fill="#444">8000</text>
+<line x1="790.0" y1="55" x2="790.0" y2="415" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="790.0" y="435" text-anchor="middle" font-size="11" fill="#444">10000</text>
+<line x1="80" y1="55" x2="80" y2="415" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="415" x2="790" y2="415" stroke="#333" stroke-width="1.5"/>
+<text x="435.0" y="465" text-anchor="middle" font-size="13" fill="#222">Düğüm Sayısı (V)</text>
+<text x="22" y="235.0" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 22 235.0)">Ortalama Süre (ms)</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.5" points="87.1,415.0 115.5,414.5 151.0,413.6 222.0,408.6 435.0,353.0 790.0,145.2"/>
+<circle cx="87.1" cy="415.0" r="4" fill="#1f77b4"/>
+<circle cx="115.5" cy="414.5" r="4" fill="#1f77b4"/>
+<circle cx="151.0" cy="413.6" r="4" fill="#1f77b4"/>
+<circle cx="222.0" cy="408.6" r="4" fill="#1f77b4"/>
+<circle cx="435.0" cy="353.0" r="4" fill="#1f77b4"/>
+<circle cx="790.0" cy="145.2" r="4" fill="#1f77b4"/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2.5" points="87.1,415.0 115.5,414.9 151.0,414.9 222.0,414.7 435.0,413.9 790.0,412.9"/>
+<circle cx="87.1" cy="415.0" r="4" fill="#2ca02c"/>
+<circle cx="115.5" cy="414.9" r="4" fill="#2ca02c"/>
+<circle cx="151.0" cy="414.9" r="4" fill="#2ca02c"/>
+<circle cx="222.0" cy="414.7" r="4" fill="#2ca02c"/>
+<circle cx="435.0" cy="413.9" r="4" fill="#2ca02c"/>
+<circle cx="790.0" cy="412.9" r="4" fill="#2ca02c"/>
+<polyline fill="none" stroke="#d62728" stroke-width="2.5" points="87.1,414.9 115.5,413.0 151.0,406.5 222.0,375.0 435.0,87.7"/>
+<circle cx="87.1" cy="414.9" r="4" fill="#d62728"/>
+<circle cx="115.5" cy="413.0" r="4" fill="#d62728"/>
+<circle cx="151.0" cy="406.5" r="4" fill="#d62728"/>
+<circle cx="222.0" cy="375.0" r="4" fill="#d62728"/>
+<circle cx="435.0" cy="87.7" r="4" fill="#d62728"/>
+<rect x="95" y="65" width="315" height="74" fill="#fff" fill-opacity="0.9" stroke="#ccc" rx="4"/>
+<line x1="105" y1="81" x2="127" y2="81" stroke="#1f77b4" stroke-width="2.5"/>
+<circle cx="116" cy="81" r="3.5" fill="#1f77b4"/>
+<text x="135" y="85" font-size="12" fill="#222">Dizi Tabanlı Dijkstra O(V²)</text>
+<line x1="105" y1="103" x2="127" y2="103" stroke="#2ca02c" stroke-width="2.5"/>
+<circle cx="116" cy="103" r="3.5" fill="#2ca02c"/>
+<text x="135" y="107" font-size="12" fill="#222">İkili Yığın Tabanlı Dijkstra O((V+E) log V)</text>
+<line x1="105" y1="125" x2="127" y2="125" stroke="#d62728" stroke-width="2.5"/>
+<circle cx="116" cy="125" r="3.5" fill="#d62728"/>
+<text x="135" y="129" font-size="12" fill="#222">Bellman-Ford O(VE)</text>
+</svg>
